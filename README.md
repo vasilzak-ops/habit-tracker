@@ -5,7 +5,7 @@
 Адаптивное веб-приложение для ежедневного контроля полезных привычек. Помогает отслеживать прогресс, формировать регулярность и анализировать результаты за неделю.
 
 
-**[Habit Tracker — главный экран](assets/habit-tracker-preview.png)
+![Habit Tracker — главный экран](assets/habit-tracker-preview.png)
 
 **[Открыть работающую версию Habit Tracker](https://habit-tracker-production-a8fce730.up.railway.app/)**
 
